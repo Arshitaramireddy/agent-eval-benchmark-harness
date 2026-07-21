@@ -1,0 +1,7 @@
+hf_cache/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.db
